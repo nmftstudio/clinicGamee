@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClinicGameee — Turnos online</title>
+<meta name="description" content="Pedí tu turno online en ClinicGameee. Especialistas, atención cálida, horarios flexibles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" id="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+          <path d="M16 5 C10 5 6 9 6 14c0 7 8 11 10 13 2-2 10-6 10-13 0-5-4-9-10-9Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M11 15h3l1.5-3 2 6 1.5-3h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="logo-text" data-text="ClinicGameee">ClinicGameee</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#turnos">Pedir turno</a>
+      <a href="#testimonios">Pacientes</a>
+    </nav>
+    <a href="#turnos" class="btn btn-primary nav-cta">Pedir turno</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Medicina general y especialidades · Calamuchita</p>
+      <h1>Tu turno, sin sala de espera eterna.</h1>
+      <p class="hero-lead">Reservá online, elegí especialista y horario, y llegá cuando de verdad te toca. Sin llamados, sin esperar al abrir la puerta.</p>
+      <div class="hero-actions">
+        <a href="#turnos" class="btn btn-primary">Reservar turno</a>
+        <a href="#especialidades" class="btn btn-ghost">Ver especialidades</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>+18</dt><dd>especialistas</dd></div>
+        <div><dt>24 hs</dt><dd>turnos online</dd></div>
+        <div><dt>4.9</dt><dd>satisfacción</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ ESPECIALIDADES ============ -->
+  <section class="section" id="especialidades">
+    <div class="wrap">
+      <p class="eyebrow">Qué atendemos</p>
+      <h2>Especialidades disponibles</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">🩺</div>
+          <h3>Medicina general</h3>
+          <p>Chequeos, controles y derivaciones. La puerta de entrada para saber qué necesitás.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🫀</div>
+          <h3>Cardiología</h3>
+          <p>Electrocardiograma, ergometría y seguimiento de presión arterial.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🦴</div>
+          <h3>Traumatología</h3>
+          <p>Lesiones deportivas, dolores articulares y rehabilitación.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🧠</div>
+          <h3>Psicología</h3>
+          <p>Espacio de escucha, terapia individual y acompañamiento.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">👶</div>
+          <h3>Pediatría</h3>
+          <p>Controles de crecimiento y vacunación para los más chicos.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🦷</div>
+          <h3>Odontología</h3>
+          <p>Limpieza, control y urgencias dentales.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EQUIPO ============ -->
+  <section class="section section-alt" id="equipo">
+    <div class="wrap">
+      <p class="eyebrow">Quién te atiende</p>
+      <h2>Nuestro equipo</h2>
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="avatar" style="--h:158">DP</div>
+          <h3>Dra. Delia Pastore</h3>
+          <p>Medicina general · MP 4471</p>
+        </article>
+        <article class="team-card">
+          <div class="avatar" style="--h:12">RA</div>
+          <h3>Dr. Rubén Aguirre</h3>
+          <p>Cardiología · MP 3390</p>
+        </article>
+        <article class="team-card">
+          <div class="avatar" style="--h:200">MS</div>
+          <h3>Dra. Milagros Sosa</h3>
+          <p>Pediatría · MP 5122</p>
+        </article>
+        <article class="team-card">
+          <div class="avatar" style="--h:88">FC</div>
+          <h3>Lic. Fede Correa</h3>
+          <p>Psicología · MP 2287</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TURNOS ============ -->
+  <section class="section" id="turnos">
+    <div class="wrap turnos-wrap">
+      <div class="turnos-copy">
+        <p class="eyebrow">Reservá en 1 minuto</p>
+        <h2>Pedí tu turno online</h2>
+        <p class="hero-lead">Completá el formulario y te confirmamos por mensaje. Podés cancelar o reprogramar hasta 24hs antes sin costo.</p>
+        <ul class="mini-list">
+          <li>Confirmación inmediata en pantalla</li>
+          <li>Recordatorio el día anterior</li>
+          <li>Historial de turnos en tu perfil</li>
+        </ul>
+      </div>
+      <form class="turno-form" id="turnoForm" autocomplete="off">
+        <div class="field">
+          <label for="f-nombre">Nombre y apellido</label>
+          <input id="f-nombre" name="nombre" type="text" placeholder="Como figura en tu DNI" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-especialidad">Especialidad</label>
+            <select id="f-especialidad" name="especialidad" required>
+              <option value="" disabled selected>Elegí una</option>
+              <option>Medicina general</option>
+              <option>Cardiología</option>
+              <option>Traumatología</option>
+              <option>Psicología</option>
+              <option>Pediatría</option>
+              <option>Odontología</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-fecha">Fecha</label>
+            <input id="f-fecha" name="fecha" type="date" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-horario">Horario preferido</label>
+          <select id="f-horario" name="horario" required>
+            <option value="" disabled selected>Elegí un horario</option>
+            <option>Mañana (8 a 12)</option>
+            <option>Tarde (14 a 18)</option>
+            <option>Noche (18 a 21)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-notas">Motivo de consulta (opcional)</label>
+          <textarea id="f-notas" name="notas" rows="3" placeholder="Contanos brevemente qué te pasa"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirmar turno</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="section section-alt" id="testimonios">
+    <div class="wrap">
+      <p class="eyebrow">Lo dicen ellos</p>
+      <h2>Pacientes de la zona</h2>
+      <div class="testi-grid">
+        <blockquote>
+          <p>«Pedí el turno un domingo a la noche y el lunes ya estaba confirmado. Un cambio total.»</p>
+          <cite>— Noelia G.</cite>
+        </blockquote>
+        <blockquote>
+          <p>«La Dra. Pastore te explica todo con calma, nunca sentís que te apuran.»</p>
+          <cite>— Martín I.</cite>
+        </blockquote>
+        <blockquote>
+          <p>«Llevé a mi hijo a pediatría y la atención fue excelente, muy prolijos.»</p>
+          <cite>— Carla V.</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <span class="logo-text" data-text="ClinicGameee">ClinicGameee</span>
+      <p>Av. Belgrano 1204, Calamuchita, Córdoba</p>
+      <p>Lun a vie 8 a 21hs · Sáb 9 a 13hs</p>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <p>turnos@clinicgameee.ar</p>
+      <p>+54 3546 15-000000</p>
+    </div>
+    <div>
+      <h4>Especialidades</h4>
+      <p>Medicina general</p>
+      <p>Cardiología · Pediatría</p>
+      <p>Psicología · Odontología</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 ClinicGameee. Todos los derechos reservados.</p>
+    <p class="scroll-hint" id="scrollHint">seguí bajando ↓</p>
+  </div>
+</footer>
+
+<!-- ============ ARCADE (easter egg, below the fold) ============ -->
+<section class="arcade" id="arcade">
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <div class="wrap arcade-inner">
+    <p class="arcade-eyebrow">// sala de espera secreta</p>
+    <h2 class="arcade-title">INSERT COIN</h2>
+    <p class="arcade-sub">mientras esperás tu turno, jugá un rato</p>
+
+    <div class="arcade-tabs" role="tablist">
+      <button class="arcade-tab is-active" data-target="runner" role="tab" aria-selected="true">Runner</button>
+      <button class="arcade-tab" data-target="gameboy" role="tab" aria-selected="false">Game Boy</button>
+    </div>
+
+    <!-- RUNNER PANEL -->
+    <div class="arcade-panel is-active" id="panel-runner">
+      <div class="runner-frame">
+        <canvas id="runnerCanvas" width="800" height="300" aria-label="Juego runner"></canvas>
+        <div class="runner-hud">
+          <span id="runnerScore">00000</span>
+          <span id="runnerBest">MEJOR 00000</span>
+        </div>
+        <div class="runner-overlay" id="runnerOverlay">
+          <p id="runnerOverlayText">Tocá, hacé click o presioná espacio para saltar</p>
+          <button class="btn btn-arcade" id="runnerStartBtn">Jugar</button>
+        </div>
+      </div>
+      <p class="arcade-hint">Espacio / click / tap: saltar · flecha abajo: agacharse</p>
+    </div>
+
+    <!-- GAMEBOY PANEL -->
+    <div class="arcade-panel" id="panel-gameboy">
+      <div class="gb-layout">
+        <div class="gameboy" id="gameboyShell">
+          <div class="gb-screen-bezel">
+            <span class="gb-power-led" id="gbLed"></span>
+            <div class="gb-screen">
+              <canvas id="gbCanvas" width="160" height="144"></canvas>
+              <div class="gb-screen-msg" id="gbScreenMsg">GAME BOY<br><span>cargá una rom para empezar</span></div>
+            </div>
+          </div>
+          <p class="gb-brand">CLINICGAMEEE <span>POCKET</span></p>
+
+          <div class="gb-controls">
+            <div class="gb-dpad" id="gbDpad">
+              <button data-key="up" aria-label="Arriba"></button>
+              <button data-key="right" aria-label="Derecha"></button>
+              <button data-key="down" aria-label="Abajo"></button>
+              <button data-key="left" aria-label="Izquierda"></button>
+              <div class="gb-dpad-center"></div>
+            </div>
+            <div class="gb-ab">
+              <button class="gb-round" data-key="b">B</button>
+              <button class="gb-round" data-key="a">A</button>
+            </div>
+          </div>
+          <div class="gb-meta">
+            <button class="gb-pill" data-key="select">SELECT</button>
+            <button class="gb-pill" data-key="start">START</button>
+          </div>
+          <div class="gb-speaker" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="gb-sidebar">
+          <h3>Cargá tu ROM</h3>
+          <p class="gb-legal">Solo subí ROMs que te pertenezcan: homebrew, backups propios o freeware. No proveemos ni alojamos ROMs comerciales.</p>
+          <label class="btn btn-arcade gb-upload-btn" for="gbRomInput">Elegir archivo .gb / .gbc</label>
+          <input type="file" id="gbRomInput" accept=".gb,.gbc" hidden>
+          <p class="gb-filename" id="gbFilename">Ningún archivo cargado</p>
+          <div class="gb-actions">
+            <button class="btn btn-ghost-arcade" id="gbPlayPause" disabled>Play / Pausa</button>
+            <button class="btn btn-ghost-arcade" id="gbReset" disabled>Reiniciar</button>
+          </div>
+          <p class="gb-status" id="gbStatus">Emulador aún no inicializado.</p>
+          <div class="gb-keys">
+            <h4>Teclado</h4>
+            <ul>
+              <li><span>Flechas</span> dirección</li>
+              <li><span>X</span> botón A</li>
+              <li><span>Z</span> botón B</li>
+              <li><span>Enter</span> Start</li>
+              <li><span>Shift</span> Select</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="arcade-footer-note">hecho con cariño (y nostalgia) por ClinicGameee</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
